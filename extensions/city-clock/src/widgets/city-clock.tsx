@@ -9,7 +9,9 @@ function useCurrentMinute() {
   const [now, setNow] = useState(() => new Date());
 
   useEffect(() => {
-    const timer = setTimeout(() => setNow(new Date()), MINUTE - (Date.now() % MINUTE));
+    // Count from the shown minute, not the current one, so a minute that starts before this effect runs isn't skipped.
+    const nextMinute = (Math.floor(now.getTime() / MINUTE) + 1) * MINUTE;
+    const timer = setTimeout(() => setNow(new Date()), nextMinute - Date.now());
     return () => clearTimeout(timer);
   }, [now]);
 
