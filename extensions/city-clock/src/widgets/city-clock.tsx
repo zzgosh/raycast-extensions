@@ -21,17 +21,17 @@ export default function CityClock() {
   const now = useCurrentMinute();
 
   return (
-    <Widget.List isLoading={false}>
+    <Widget.Stats isLoading={false}>
       <Widget.EmptyState title="No city" subtitle="Choose one in the widget's settings" />
       {parseCities([city1, city2, city3]).map(({ id, name, timeZone }) => {
         const time = formatTime(now, timeZone, hour24);
         const date = formatDate(now, timeZone);
         return (
-          <Widget.List.Item
+          <Widget.Stats.Item
             key={id}
             id={id}
-            subtitle={`${name} · ${date}`}
-            title={time}
+            title={`${name} · ${date}`}
+            value={time}
             actions={
               <ActionPanel>
                 <Action.CopyToClipboard title="Copy Time and Date" content={`${time} · ${date} (${name})`} />
@@ -40,6 +40,6 @@ export default function CityClock() {
           />
         );
       })}
-    </Widget.List>
+    </Widget.Stats>
   );
 }
