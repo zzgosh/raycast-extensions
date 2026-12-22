@@ -1,0 +1,1586 @@
+{
+  "$schema": "https://www.raycast.com/schemas/extension.json",
+  "name": "city-clock",
+  "title": "City Clock",
+  "description": "See the current time and date in up to three cities at the top of Root Search with a minimal widget.",
+  "icon": "icon.png",
+  "author": "jeejeeguan",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "categories": [
+    "Productivity"
+  ],
+  "keywords": [
+    "time",
+    "time zone",
+    "timezone",
+    "world clock",
+    "date"
+  ],
+  "license": "MIT",
+  "widgets": [
+    {
+      "name": "city-clock",
+      "title": "City Clock",
+      "description": "The current time and date in the cities you choose",
+      "interval": "1m",
+      "preferences": [
+        {
+          "name": "city1",
+          "title": "City",
+          "description": "The city to show first",
+          "type": "dropdown",
+          "required": false,
+          "default": "Asia/Shanghai|Beijing",
+          "data": [
+            {
+              "title": "Abu Dhabi",
+              "value": "Asia/Dubai|Abu Dhabi"
+            },
+            {
+              "title": "Accra",
+              "value": "Africa/Accra|Accra"
+            },
+            {
+              "title": "Addis Ababa",
+              "value": "Africa/Addis_Ababa|Addis Ababa"
+            },
+            {
+              "title": "Adelaide",
+              "value": "Australia/Adelaide|Adelaide"
+            },
+            {
+              "title": "Almaty",
+              "value": "Asia/Almaty|Almaty"
+            },
+            {
+              "title": "Amsterdam",
+              "value": "Europe/Amsterdam|Amsterdam"
+            },
+            {
+              "title": "Anchorage",
+              "value": "America/Anchorage|Anchorage"
+            },
+            {
+              "title": "Athens",
+              "value": "Europe/Athens|Athens"
+            },
+            {
+              "title": "Atlanta",
+              "value": "America/New_York|Atlanta"
+            },
+            {
+              "title": "Auckland",
+              "value": "Pacific/Auckland|Auckland"
+            },
+            {
+              "title": "Austin",
+              "value": "America/Chicago|Austin"
+            },
+            {
+              "title": "Baghdad",
+              "value": "Asia/Baghdad|Baghdad"
+            },
+            {
+              "title": "Baku",
+              "value": "Asia/Baku|Baku"
+            },
+            {
+              "title": "Bangkok",
+              "value": "Asia/Bangkok|Bangkok"
+            },
+            {
+              "title": "Barcelona",
+              "value": "Europe/Madrid|Barcelona"
+            },
+            {
+              "title": "Beijing",
+              "value": "Asia/Shanghai|Beijing"
+            },
+            {
+              "title": "Beirut",
+              "value": "Asia/Beirut|Beirut"
+            },
+            {
+              "title": "Bengaluru",
+              "value": "Asia/Kolkata|Bengaluru"
+            },
+            {
+              "title": "Berlin",
+              "value": "Europe/Berlin|Berlin"
+            },
+            {
+              "title": "Bogotá",
+              "value": "America/Bogota|Bogotá"
+            },
+            {
+              "title": "Boston",
+              "value": "America/New_York|Boston"
+            },
+            {
+              "title": "Brisbane",
+              "value": "Australia/Brisbane|Brisbane"
+            },
+            {
+              "title": "Brussels",
+              "value": "Europe/Brussels|Brussels"
+            },
+            {
+              "title": "Bucharest",
+              "value": "Europe/Bucharest|Bucharest"
+            },
+            {
+              "title": "Budapest",
+              "value": "Europe/Budapest|Budapest"
+            },
+            {
+              "title": "Buenos Aires",
+              "value": "America/Argentina/Buenos_Aires|Buenos Aires"
+            },
+            {
+              "title": "Cairo",
+              "value": "Africa/Cairo|Cairo"
+            },
+            {
+              "title": "Calgary",
+              "value": "America/Edmonton|Calgary"
+            },
+            {
+              "title": "Cape Town",
+              "value": "Africa/Johannesburg|Cape Town"
+            },
+            {
+              "title": "Caracas",
+              "value": "America/Caracas|Caracas"
+            },
+            {
+              "title": "Casablanca",
+              "value": "Africa/Casablanca|Casablanca"
+            },
+            {
+              "title": "Chengdu",
+              "value": "Asia/Shanghai|Chengdu"
+            },
+            {
+              "title": "Chicago",
+              "value": "America/Chicago|Chicago"
+            },
+            {
+              "title": "Colombo",
+              "value": "Asia/Colombo|Colombo"
+            },
+            {
+              "title": "Copenhagen",
+              "value": "Europe/Copenhagen|Copenhagen"
+            },
+            {
+              "title": "Dallas",
+              "value": "America/Chicago|Dallas"
+            },
+            {
+              "title": "Darwin",
+              "value": "Australia/Darwin|Darwin"
+            },
+            {
+              "title": "Delhi",
+              "value": "Asia/Kolkata|Delhi"
+            },
+            {
+              "title": "Denver",
+              "value": "America/Denver|Denver"
+            },
+            {
+              "title": "Dhaka",
+              "value": "Asia/Dhaka|Dhaka"
+            },
+            {
+              "title": "Doha",
+              "value": "Asia/Qatar|Doha"
+            },
+            {
+              "title": "Dubai",
+              "value": "Asia/Dubai|Dubai"
+            },
+            {
+              "title": "Dublin",
+              "value": "Europe/Dublin|Dublin"
+            },
+            {
+              "title": "Fiji",
+              "value": "Pacific/Fiji|Fiji"
+            },
+            {
+              "title": "Frankfurt",
+              "value": "Europe/Berlin|Frankfurt"
+            },
+            {
+              "title": "Geneva",
+              "value": "Europe/Zurich|Geneva"
+            },
+            {
+              "title": "Guangzhou",
+              "value": "Asia/Shanghai|Guangzhou"
+            },
+            {
+              "title": "Halifax",
+              "value": "America/Halifax|Halifax"
+            },
+            {
+              "title": "Hangzhou",
+              "value": "Asia/Shanghai|Hangzhou"
+            },
+            {
+              "title": "Hanoi",
+              "value": "Asia/Bangkok|Hanoi"
+            },
+            {
+              "title": "Havana",
+              "value": "America/Havana|Havana"
+            },
+            {
+              "title": "Helsinki",
+              "value": "Europe/Helsinki|Helsinki"
+            },
+            {
+              "title": "Ho Chi Minh City",
+              "value": "Asia/Ho_Chi_Minh|Ho Chi Minh City"
+            },
+            {
+              "title": "Hong Kong",
+              "value": "Asia/Hong_Kong|Hong Kong"
+            },
+            {
+              "title": "Honolulu",
+              "value": "Pacific/Honolulu|Honolulu"
+            },
+            {
+              "title": "Houston",
+              "value": "America/Chicago|Houston"
+            },
+            {
+              "title": "Istanbul",
+              "value": "Europe/Istanbul|Istanbul"
+            },
+            {
+              "title": "Jakarta",
+              "value": "Asia/Jakarta|Jakarta"
+            },
+            {
+              "title": "Jerusalem",
+              "value": "Asia/Jerusalem|Jerusalem"
+            },
+            {
+              "title": "Johannesburg",
+              "value": "Africa/Johannesburg|Johannesburg"
+            },
+            {
+              "title": "Kabul",
+              "value": "Asia/Kabul|Kabul"
+            },
+            {
+              "title": "Karachi",
+              "value": "Asia/Karachi|Karachi"
+            },
+            {
+              "title": "Kathmandu",
+              "value": "Asia/Kathmandu|Kathmandu"
+            },
+            {
+              "title": "Kuala Lumpur",
+              "value": "Asia/Kuala_Lumpur|Kuala Lumpur"
+            },
+            {
+              "title": "Kyiv",
+              "value": "Europe/Kiev|Kyiv"
+            },
+            {
+              "title": "Lagos",
+              "value": "Africa/Lagos|Lagos"
+            },
+            {
+              "title": "Las Vegas",
+              "value": "America/Los_Angeles|Las Vegas"
+            },
+            {
+              "title": "Lima",
+              "value": "America/Lima|Lima"
+            },
+            {
+              "title": "Lisbon",
+              "value": "Europe/Lisbon|Lisbon"
+            },
+            {
+              "title": "London",
+              "value": "Europe/London|London"
+            },
+            {
+              "title": "Los Angeles",
+              "value": "America/Los_Angeles|Los Angeles"
+            },
+            {
+              "title": "Macau",
+              "value": "Asia/Macau|Macau"
+            },
+            {
+              "title": "Madrid",
+              "value": "Europe/Madrid|Madrid"
+            },
+            {
+              "title": "Manila",
+              "value": "Asia/Manila|Manila"
+            },
+            {
+              "title": "Melbourne",
+              "value": "Australia/Melbourne|Melbourne"
+            },
+            {
+              "title": "Mexico City",
+              "value": "America/Mexico_City|Mexico City"
+            },
+            {
+              "title": "Miami",
+              "value": "America/New_York|Miami"
+            },
+            {
+              "title": "Milan",
+              "value": "Europe/Rome|Milan"
+            },
+            {
+              "title": "Montréal",
+              "value": "America/Toronto|Montréal"
+            },
+            {
+              "title": "Moscow",
+              "value": "Europe/Moscow|Moscow"
+            },
+            {
+              "title": "Mumbai",
+              "value": "Asia/Kolkata|Mumbai"
+            },
+            {
+              "title": "Munich",
+              "value": "Europe/Berlin|Munich"
+            },
+            {
+              "title": "Nairobi",
+              "value": "Africa/Nairobi|Nairobi"
+            },
+            {
+              "title": "New York",
+              "value": "America/New_York|New York"
+            },
+            {
+              "title": "Osaka",
+              "value": "Asia/Tokyo|Osaka"
+            },
+            {
+              "title": "Oslo",
+              "value": "Europe/Oslo|Oslo"
+            },
+            {
+              "title": "Paris",
+              "value": "Europe/Paris|Paris"
+            },
+            {
+              "title": "Perth",
+              "value": "Australia/Perth|Perth"
+            },
+            {
+              "title": "Philadelphia",
+              "value": "America/New_York|Philadelphia"
+            },
+            {
+              "title": "Phoenix",
+              "value": "America/Phoenix|Phoenix"
+            },
+            {
+              "title": "Portland",
+              "value": "America/Los_Angeles|Portland"
+            },
+            {
+              "title": "Prague",
+              "value": "Europe/Prague|Prague"
+            },
+            {
+              "title": "Reykjavík",
+              "value": "Atlantic/Reykjavik|Reykjavík"
+            },
+            {
+              "title": "Riyadh",
+              "value": "Asia/Riyadh|Riyadh"
+            },
+            {
+              "title": "Rome",
+              "value": "Europe/Rome|Rome"
+            },
+            {
+              "title": "San Diego",
+              "value": "America/Los_Angeles|San Diego"
+            },
+            {
+              "title": "San Francisco",
+              "value": "America/Los_Angeles|San Francisco"
+            },
+            {
+              "title": "Santiago",
+              "value": "America/Santiago|Santiago"
+            },
+            {
+              "title": "São Paulo",
+              "value": "America/Sao_Paulo|São Paulo"
+            },
+            {
+              "title": "Seattle",
+              "value": "America/Los_Angeles|Seattle"
+            },
+            {
+              "title": "Seoul",
+              "value": "Asia/Seoul|Seoul"
+            },
+            {
+              "title": "Shanghai",
+              "value": "Asia/Shanghai|Shanghai"
+            },
+            {
+              "title": "Shenzhen",
+              "value": "Asia/Shanghai|Shenzhen"
+            },
+            {
+              "title": "Singapore",
+              "value": "Asia/Singapore|Singapore"
+            },
+            {
+              "title": "Sofia",
+              "value": "Europe/Sofia|Sofia"
+            },
+            {
+              "title": "St. John's",
+              "value": "America/St_Johns|St. John's"
+            },
+            {
+              "title": "Stockholm",
+              "value": "Europe/Stockholm|Stockholm"
+            },
+            {
+              "title": "Sydney",
+              "value": "Australia/Sydney|Sydney"
+            },
+            {
+              "title": "Taipei",
+              "value": "Asia/Taipei|Taipei"
+            },
+            {
+              "title": "Tashkent",
+              "value": "Asia/Tashkent|Tashkent"
+            },
+            {
+              "title": "Tbilisi",
+              "value": "Asia/Tbilisi|Tbilisi"
+            },
+            {
+              "title": "Tehran",
+              "value": "Asia/Tehran|Tehran"
+            },
+            {
+              "title": "Tel Aviv",
+              "value": "Asia/Jerusalem|Tel Aviv"
+            },
+            {
+              "title": "Tokyo",
+              "value": "Asia/Tokyo|Tokyo"
+            },
+            {
+              "title": "Toronto",
+              "value": "America/Toronto|Toronto"
+            },
+            {
+              "title": "Ulaanbaatar",
+              "value": "Asia/Ulaanbaatar|Ulaanbaatar"
+            },
+            {
+              "title": "Vancouver",
+              "value": "America/Vancouver|Vancouver"
+            },
+            {
+              "title": "Vienna",
+              "value": "Europe/Vienna|Vienna"
+            },
+            {
+              "title": "Warsaw",
+              "value": "Europe/Warsaw|Warsaw"
+            },
+            {
+              "title": "Washington, D.C.",
+              "value": "America/New_York|Washington, D.C."
+            },
+            {
+              "title": "Yangon",
+              "value": "Asia/Yangon|Yangon"
+            },
+            {
+              "title": "Yerevan",
+              "value": "Asia/Yerevan|Yerevan"
+            },
+            {
+              "title": "Zurich",
+              "value": "Europe/Zurich|Zurich"
+            },
+            {
+              "title": "UTC",
+              "value": "UTC|UTC"
+            }
+          ]
+        },
+        {
+          "name": "city2",
+          "title": "Second City",
+          "description": "Shown beside the first city on wider cards, or on the next page",
+          "type": "dropdown",
+          "required": false,
+          "default": "none",
+          "data": [
+            {
+              "title": "None",
+              "value": "none"
+            },
+            {
+              "title": "Abu Dhabi",
+              "value": "Asia/Dubai|Abu Dhabi"
+            },
+            {
+              "title": "Accra",
+              "value": "Africa/Accra|Accra"
+            },
+            {
+              "title": "Addis Ababa",
+              "value": "Africa/Addis_Ababa|Addis Ababa"
+            },
+            {
+              "title": "Adelaide",
+              "value": "Australia/Adelaide|Adelaide"
+            },
+            {
+              "title": "Almaty",
+              "value": "Asia/Almaty|Almaty"
+            },
+            {
+              "title": "Amsterdam",
+              "value": "Europe/Amsterdam|Amsterdam"
+            },
+            {
+              "title": "Anchorage",
+              "value": "America/Anchorage|Anchorage"
+            },
+            {
+              "title": "Athens",
+              "value": "Europe/Athens|Athens"
+            },
+            {
+              "title": "Atlanta",
+              "value": "America/New_York|Atlanta"
+            },
+            {
+              "title": "Auckland",
+              "value": "Pacific/Auckland|Auckland"
+            },
+            {
+              "title": "Austin",
+              "value": "America/Chicago|Austin"
+            },
+            {
+              "title": "Baghdad",
+              "value": "Asia/Baghdad|Baghdad"
+            },
+            {
+              "title": "Baku",
+              "value": "Asia/Baku|Baku"
+            },
+            {
+              "title": "Bangkok",
+              "value": "Asia/Bangkok|Bangkok"
+            },
+            {
+              "title": "Barcelona",
+              "value": "Europe/Madrid|Barcelona"
+            },
+            {
+              "title": "Beijing",
+              "value": "Asia/Shanghai|Beijing"
+            },
+            {
+              "title": "Beirut",
+              "value": "Asia/Beirut|Beirut"
+            },
+            {
+              "title": "Bengaluru",
+              "value": "Asia/Kolkata|Bengaluru"
+            },
+            {
+              "title": "Berlin",
+              "value": "Europe/Berlin|Berlin"
+            },
+            {
+              "title": "Bogotá",
+              "value": "America/Bogota|Bogotá"
+            },
+            {
+              "title": "Boston",
+              "value": "America/New_York|Boston"
+            },
+            {
+              "title": "Brisbane",
+              "value": "Australia/Brisbane|Brisbane"
+            },
+            {
+              "title": "Brussels",
+              "value": "Europe/Brussels|Brussels"
+            },
+            {
+              "title": "Bucharest",
+              "value": "Europe/Bucharest|Bucharest"
+            },
+            {
+              "title": "Budapest",
+              "value": "Europe/Budapest|Budapest"
+            },
+            {
+              "title": "Buenos Aires",
+              "value": "America/Argentina/Buenos_Aires|Buenos Aires"
+            },
+            {
+              "title": "Cairo",
+              "value": "Africa/Cairo|Cairo"
+            },
+            {
+              "title": "Calgary",
+              "value": "America/Edmonton|Calgary"
+            },
+            {
+              "title": "Cape Town",
+              "value": "Africa/Johannesburg|Cape Town"
+            },
+            {
+              "title": "Caracas",
+              "value": "America/Caracas|Caracas"
+            },
+            {
+              "title": "Casablanca",
+              "value": "Africa/Casablanca|Casablanca"
+            },
+            {
+              "title": "Chengdu",
+              "value": "Asia/Shanghai|Chengdu"
+            },
+            {
+              "title": "Chicago",
+              "value": "America/Chicago|Chicago"
+            },
+            {
+              "title": "Colombo",
+              "value": "Asia/Colombo|Colombo"
+            },
+            {
+              "title": "Copenhagen",
+              "value": "Europe/Copenhagen|Copenhagen"
+            },
+            {
+              "title": "Dallas",
+              "value": "America/Chicago|Dallas"
+            },
+            {
+              "title": "Darwin",
+              "value": "Australia/Darwin|Darwin"
+            },
+            {
+              "title": "Delhi",
+              "value": "Asia/Kolkata|Delhi"
+            },
+            {
+              "title": "Denver",
+              "value": "America/Denver|Denver"
+            },
+            {
+              "title": "Dhaka",
+              "value": "Asia/Dhaka|Dhaka"
+            },
+            {
+              "title": "Doha",
+              "value": "Asia/Qatar|Doha"
+            },
+            {
+              "title": "Dubai",
+              "value": "Asia/Dubai|Dubai"
+            },
+            {
+              "title": "Dublin",
+              "value": "Europe/Dublin|Dublin"
+            },
+            {
+              "title": "Fiji",
+              "value": "Pacific/Fiji|Fiji"
+            },
+            {
+              "title": "Frankfurt",
+              "value": "Europe/Berlin|Frankfurt"
+            },
+            {
+              "title": "Geneva",
+              "value": "Europe/Zurich|Geneva"
+            },
+            {
+              "title": "Guangzhou",
+              "value": "Asia/Shanghai|Guangzhou"
+            },
+            {
+              "title": "Halifax",
+              "value": "America/Halifax|Halifax"
+            },
+            {
+              "title": "Hangzhou",
+              "value": "Asia/Shanghai|Hangzhou"
+            },
+            {
+              "title": "Hanoi",
+              "value": "Asia/Bangkok|Hanoi"
+            },
+            {
+              "title": "Havana",
+              "value": "America/Havana|Havana"
+            },
+            {
+              "title": "Helsinki",
+              "value": "Europe/Helsinki|Helsinki"
+            },
+            {
+              "title": "Ho Chi Minh City",
+              "value": "Asia/Ho_Chi_Minh|Ho Chi Minh City"
+            },
+            {
+              "title": "Hong Kong",
+              "value": "Asia/Hong_Kong|Hong Kong"
+            },
+            {
+              "title": "Honolulu",
+              "value": "Pacific/Honolulu|Honolulu"
+            },
+            {
+              "title": "Houston",
+              "value": "America/Chicago|Houston"
+            },
+            {
+              "title": "Istanbul",
+              "value": "Europe/Istanbul|Istanbul"
+            },
+            {
+              "title": "Jakarta",
+              "value": "Asia/Jakarta|Jakarta"
+            },
+            {
+              "title": "Jerusalem",
+              "value": "Asia/Jerusalem|Jerusalem"
+            },
+            {
+              "title": "Johannesburg",
+              "value": "Africa/Johannesburg|Johannesburg"
+            },
+            {
+              "title": "Kabul",
+              "value": "Asia/Kabul|Kabul"
+            },
+            {
+              "title": "Karachi",
+              "value": "Asia/Karachi|Karachi"
+            },
+            {
+              "title": "Kathmandu",
+              "value": "Asia/Kathmandu|Kathmandu"
+            },
+            {
+              "title": "Kuala Lumpur",
+              "value": "Asia/Kuala_Lumpur|Kuala Lumpur"
+            },
+            {
+              "title": "Kyiv",
+              "value": "Europe/Kiev|Kyiv"
+            },
+            {
+              "title": "Lagos",
+              "value": "Africa/Lagos|Lagos"
+            },
+            {
+              "title": "Las Vegas",
+              "value": "America/Los_Angeles|Las Vegas"
+            },
+            {
+              "title": "Lima",
+              "value": "America/Lima|Lima"
+            },
+            {
+              "title": "Lisbon",
+              "value": "Europe/Lisbon|Lisbon"
+            },
+            {
+              "title": "London",
+              "value": "Europe/London|London"
+            },
+            {
+              "title": "Los Angeles",
+              "value": "America/Los_Angeles|Los Angeles"
+            },
+            {
+              "title": "Macau",
+              "value": "Asia/Macau|Macau"
+            },
+            {
+              "title": "Madrid",
+              "value": "Europe/Madrid|Madrid"
+            },
+            {
+              "title": "Manila",
+              "value": "Asia/Manila|Manila"
+            },
+            {
+              "title": "Melbourne",
+              "value": "Australia/Melbourne|Melbourne"
+            },
+            {
+              "title": "Mexico City",
+              "value": "America/Mexico_City|Mexico City"
+            },
+            {
+              "title": "Miami",
+              "value": "America/New_York|Miami"
+            },
+            {
+              "title": "Milan",
+              "value": "Europe/Rome|Milan"
+            },
+            {
+              "title": "Montréal",
+              "value": "America/Toronto|Montréal"
+            },
+            {
+              "title": "Moscow",
+              "value": "Europe/Moscow|Moscow"
+            },
+            {
+              "title": "Mumbai",
+              "value": "Asia/Kolkata|Mumbai"
+            },
+            {
+              "title": "Munich",
+              "value": "Europe/Berlin|Munich"
+            },
+            {
+              "title": "Nairobi",
+              "value": "Africa/Nairobi|Nairobi"
+            },
+            {
+              "title": "New York",
+              "value": "America/New_York|New York"
+            },
+            {
+              "title": "Osaka",
+              "value": "Asia/Tokyo|Osaka"
+            },
+            {
+              "title": "Oslo",
+              "value": "Europe/Oslo|Oslo"
+            },
+            {
+              "title": "Paris",
+              "value": "Europe/Paris|Paris"
+            },
+            {
+              "title": "Perth",
+              "value": "Australia/Perth|Perth"
+            },
+            {
+              "title": "Philadelphia",
+              "value": "America/New_York|Philadelphia"
+            },
+            {
+              "title": "Phoenix",
+              "value": "America/Phoenix|Phoenix"
+            },
+            {
+              "title": "Portland",
+              "value": "America/Los_Angeles|Portland"
+            },
+            {
+              "title": "Prague",
+              "value": "Europe/Prague|Prague"
+            },
+            {
+              "title": "Reykjavík",
+              "value": "Atlantic/Reykjavik|Reykjavík"
+            },
+            {
+              "title": "Riyadh",
+              "value": "Asia/Riyadh|Riyadh"
+            },
+            {
+              "title": "Rome",
+              "value": "Europe/Rome|Rome"
+            },
+            {
+              "title": "San Diego",
+              "value": "America/Los_Angeles|San Diego"
+            },
+            {
+              "title": "San Francisco",
+              "value": "America/Los_Angeles|San Francisco"
+            },
+            {
+              "title": "Santiago",
+              "value": "America/Santiago|Santiago"
+            },
+            {
+              "title": "São Paulo",
+              "value": "America/Sao_Paulo|São Paulo"
+            },
+            {
+              "title": "Seattle",
+              "value": "America/Los_Angeles|Seattle"
+            },
+            {
+              "title": "Seoul",
+              "value": "Asia/Seoul|Seoul"
+            },
+            {
+              "title": "Shanghai",
+              "value": "Asia/Shanghai|Shanghai"
+            },
+            {
+              "title": "Shenzhen",
+              "value": "Asia/Shanghai|Shenzhen"
+            },
+            {
+              "title": "Singapore",
+              "value": "Asia/Singapore|Singapore"
+            },
+            {
+              "title": "Sofia",
+              "value": "Europe/Sofia|Sofia"
+            },
+            {
+              "title": "St. John's",
+              "value": "America/St_Johns|St. John's"
+            },
+            {
+              "title": "Stockholm",
+              "value": "Europe/Stockholm|Stockholm"
+            },
+            {
+              "title": "Sydney",
+              "value": "Australia/Sydney|Sydney"
+            },
+            {
+              "title": "Taipei",
+              "value": "Asia/Taipei|Taipei"
+            },
+            {
+              "title": "Tashkent",
+              "value": "Asia/Tashkent|Tashkent"
+            },
+            {
+              "title": "Tbilisi",
+              "value": "Asia/Tbilisi|Tbilisi"
+            },
+            {
+              "title": "Tehran",
+              "value": "Asia/Tehran|Tehran"
+            },
+            {
+              "title": "Tel Aviv",
+              "value": "Asia/Jerusalem|Tel Aviv"
+            },
+            {
+              "title": "Tokyo",
+              "value": "Asia/Tokyo|Tokyo"
+            },
+            {
+              "title": "Toronto",
+              "value": "America/Toronto|Toronto"
+            },
+            {
+              "title": "Ulaanbaatar",
+              "value": "Asia/Ulaanbaatar|Ulaanbaatar"
+            },
+            {
+              "title": "Vancouver",
+              "value": "America/Vancouver|Vancouver"
+            },
+            {
+              "title": "Vienna",
+              "value": "Europe/Vienna|Vienna"
+            },
+            {
+              "title": "Warsaw",
+              "value": "Europe/Warsaw|Warsaw"
+            },
+            {
+              "title": "Washington, D.C.",
+              "value": "America/New_York|Washington, D.C."
+            },
+            {
+              "title": "Yangon",
+              "value": "Asia/Yangon|Yangon"
+            },
+            {
+              "title": "Yerevan",
+              "value": "Asia/Yerevan|Yerevan"
+            },
+            {
+              "title": "Zurich",
+              "value": "Europe/Zurich|Zurich"
+            },
+            {
+              "title": "UTC",
+              "value": "UTC|UTC"
+            }
+          ]
+        },
+        {
+          "name": "city3",
+          "title": "Third City",
+          "description": "Shown after the second city",
+          "type": "dropdown",
+          "required": false,
+          "default": "none",
+          "data": [
+            {
+              "title": "None",
+              "value": "none"
+            },
+            {
+              "title": "Abu Dhabi",
+              "value": "Asia/Dubai|Abu Dhabi"
+            },
+            {
+              "title": "Accra",
+              "value": "Africa/Accra|Accra"
+            },
+            {
+              "title": "Addis Ababa",
+              "value": "Africa/Addis_Ababa|Addis Ababa"
+            },
+            {
+              "title": "Adelaide",
+              "value": "Australia/Adelaide|Adelaide"
+            },
+            {
+              "title": "Almaty",
+              "value": "Asia/Almaty|Almaty"
+            },
+            {
+              "title": "Amsterdam",
+              "value": "Europe/Amsterdam|Amsterdam"
+            },
+            {
+              "title": "Anchorage",
+              "value": "America/Anchorage|Anchorage"
+            },
+            {
+              "title": "Athens",
+              "value": "Europe/Athens|Athens"
+            },
+            {
+              "title": "Atlanta",
+              "value": "America/New_York|Atlanta"
+            },
+            {
+              "title": "Auckland",
+              "value": "Pacific/Auckland|Auckland"
+            },
+            {
+              "title": "Austin",
+              "value": "America/Chicago|Austin"
+            },
+            {
+              "title": "Baghdad",
+              "value": "Asia/Baghdad|Baghdad"
+            },
+            {
+              "title": "Baku",
+              "value": "Asia/Baku|Baku"
+            },
+            {
+              "title": "Bangkok",
+              "value": "Asia/Bangkok|Bangkok"
+            },
+            {
+              "title": "Barcelona",
+              "value": "Europe/Madrid|Barcelona"
+            },
+            {
+              "title": "Beijing",
+              "value": "Asia/Shanghai|Beijing"
+            },
+            {
+              "title": "Beirut",
+              "value": "Asia/Beirut|Beirut"
+            },
+            {
+              "title": "Bengaluru",
+              "value": "Asia/Kolkata|Bengaluru"
+            },
+            {
+              "title": "Berlin",
+              "value": "Europe/Berlin|Berlin"
+            },
+            {
+              "title": "Bogotá",
+              "value": "America/Bogota|Bogotá"
+            },
+            {
+              "title": "Boston",
+              "value": "America/New_York|Boston"
+            },
+            {
+              "title": "Brisbane",
+              "value": "Australia/Brisbane|Brisbane"
+            },
+            {
+              "title": "Brussels",
+              "value": "Europe/Brussels|Brussels"
+            },
+            {
+              "title": "Bucharest",
+              "value": "Europe/Bucharest|Bucharest"
+            },
+            {
+              "title": "Budapest",
+              "value": "Europe/Budapest|Budapest"
+            },
+            {
+              "title": "Buenos Aires",
+              "value": "America/Argentina/Buenos_Aires|Buenos Aires"
+            },
+            {
+              "title": "Cairo",
+              "value": "Africa/Cairo|Cairo"
+            },
+            {
+              "title": "Calgary",
+              "value": "America/Edmonton|Calgary"
+            },
+            {
+              "title": "Cape Town",
+              "value": "Africa/Johannesburg|Cape Town"
+            },
+            {
+              "title": "Caracas",
+              "value": "America/Caracas|Caracas"
+            },
+            {
+              "title": "Casablanca",
+              "value": "Africa/Casablanca|Casablanca"
+            },
+            {
+              "title": "Chengdu",
+              "value": "Asia/Shanghai|Chengdu"
+            },
+            {
+              "title": "Chicago",
+              "value": "America/Chicago|Chicago"
+            },
+            {
+              "title": "Colombo",
+              "value": "Asia/Colombo|Colombo"
+            },
+            {
+              "title": "Copenhagen",
+              "value": "Europe/Copenhagen|Copenhagen"
+            },
+            {
+              "title": "Dallas",
+              "value": "America/Chicago|Dallas"
+            },
+            {
+              "title": "Darwin",
+              "value": "Australia/Darwin|Darwin"
+            },
+            {
+              "title": "Delhi",
+              "value": "Asia/Kolkata|Delhi"
+            },
+            {
+              "title": "Denver",
+              "value": "America/Denver|Denver"
+            },
+            {
+              "title": "Dhaka",
+              "value": "Asia/Dhaka|Dhaka"
+            },
+            {
+              "title": "Doha",
+              "value": "Asia/Qatar|Doha"
+            },
+            {
+              "title": "Dubai",
+              "value": "Asia/Dubai|Dubai"
+            },
+            {
+              "title": "Dublin",
+              "value": "Europe/Dublin|Dublin"
+            },
+            {
+              "title": "Fiji",
+              "value": "Pacific/Fiji|Fiji"
+            },
+            {
+              "title": "Frankfurt",
+              "value": "Europe/Berlin|Frankfurt"
+            },
+            {
+              "title": "Geneva",
+              "value": "Europe/Zurich|Geneva"
+            },
+            {
+              "title": "Guangzhou",
+              "value": "Asia/Shanghai|Guangzhou"
+            },
+            {
+              "title": "Halifax",
+              "value": "America/Halifax|Halifax"
+            },
+            {
+              "title": "Hangzhou",
+              "value": "Asia/Shanghai|Hangzhou"
+            },
+            {
+              "title": "Hanoi",
+              "value": "Asia/Bangkok|Hanoi"
+            },
+            {
+              "title": "Havana",
+              "value": "America/Havana|Havana"
+            },
+            {
+              "title": "Helsinki",
+              "value": "Europe/Helsinki|Helsinki"
+            },
+            {
+              "title": "Ho Chi Minh City",
+              "value": "Asia/Ho_Chi_Minh|Ho Chi Minh City"
+            },
+            {
+              "title": "Hong Kong",
+              "value": "Asia/Hong_Kong|Hong Kong"
+            },
+            {
+              "title": "Honolulu",
+              "value": "Pacific/Honolulu|Honolulu"
+            },
+            {
+              "title": "Houston",
+              "value": "America/Chicago|Houston"
+            },
+            {
+              "title": "Istanbul",
+              "value": "Europe/Istanbul|Istanbul"
+            },
+            {
+              "title": "Jakarta",
+              "value": "Asia/Jakarta|Jakarta"
+            },
+            {
+              "title": "Jerusalem",
+              "value": "Asia/Jerusalem|Jerusalem"
+            },
+            {
+              "title": "Johannesburg",
+              "value": "Africa/Johannesburg|Johannesburg"
+            },
+            {
+              "title": "Kabul",
+              "value": "Asia/Kabul|Kabul"
+            },
+            {
+              "title": "Karachi",
+              "value": "Asia/Karachi|Karachi"
+            },
+            {
+              "title": "Kathmandu",
+              "value": "Asia/Kathmandu|Kathmandu"
+            },
+            {
+              "title": "Kuala Lumpur",
+              "value": "Asia/Kuala_Lumpur|Kuala Lumpur"
+            },
+            {
+              "title": "Kyiv",
+              "value": "Europe/Kiev|Kyiv"
+            },
+            {
+              "title": "Lagos",
+              "value": "Africa/Lagos|Lagos"
+            },
+            {
+              "title": "Las Vegas",
+              "value": "America/Los_Angeles|Las Vegas"
+            },
+            {
+              "title": "Lima",
+              "value": "America/Lima|Lima"
+            },
+            {
+              "title": "Lisbon",
+              "value": "Europe/Lisbon|Lisbon"
+            },
+            {
+              "title": "London",
+              "value": "Europe/London|London"
+            },
+            {
+              "title": "Los Angeles",
+              "value": "America/Los_Angeles|Los Angeles"
+            },
+            {
+              "title": "Macau",
+              "value": "Asia/Macau|Macau"
+            },
+            {
+              "title": "Madrid",
+              "value": "Europe/Madrid|Madrid"
+            },
+            {
+              "title": "Manila",
+              "value": "Asia/Manila|Manila"
+            },
+            {
+              "title": "Melbourne",
+              "value": "Australia/Melbourne|Melbourne"
+            },
+            {
+              "title": "Mexico City",
+              "value": "America/Mexico_City|Mexico City"
+            },
+            {
+              "title": "Miami",
+              "value": "America/New_York|Miami"
+            },
+            {
+              "title": "Milan",
+              "value": "Europe/Rome|Milan"
+            },
+            {
+              "title": "Montréal",
+              "value": "America/Toronto|Montréal"
+            },
+            {
+              "title": "Moscow",
+              "value": "Europe/Moscow|Moscow"
+            },
+            {
+              "title": "Mumbai",
+              "value": "Asia/Kolkata|Mumbai"
+            },
+            {
+              "title": "Munich",
+              "value": "Europe/Berlin|Munich"
+            },
+            {
+              "title": "Nairobi",
+              "value": "Africa/Nairobi|Nairobi"
+            },
+            {
+              "title": "New York",
+              "value": "America/New_York|New York"
+            },
+            {
+              "title": "Osaka",
+              "value": "Asia/Tokyo|Osaka"
+            },
+            {
+              "title": "Oslo",
+              "value": "Europe/Oslo|Oslo"
+            },
+            {
+              "title": "Paris",
+              "value": "Europe/Paris|Paris"
+            },
+            {
+              "title": "Perth",
+              "value": "Australia/Perth|Perth"
+            },
+            {
+              "title": "Philadelphia",
+              "value": "America/New_York|Philadelphia"
+            },
+            {
+              "title": "Phoenix",
+              "value": "America/Phoenix|Phoenix"
+            },
+            {
+              "title": "Portland",
+              "value": "America/Los_Angeles|Portland"
+            },
+            {
+              "title": "Prague",
+              "value": "Europe/Prague|Prague"
+            },
+            {
+              "title": "Reykjavík",
+              "value": "Atlantic/Reykjavik|Reykjavík"
+            },
+            {
+              "title": "Riyadh",
+              "value": "Asia/Riyadh|Riyadh"
+            },
+            {
+              "title": "Rome",
+              "value": "Europe/Rome|Rome"
+            },
+            {
+              "title": "San Diego",
+              "value": "America/Los_Angeles|San Diego"
+            },
+            {
+              "title": "San Francisco",
+              "value": "America/Los_Angeles|San Francisco"
+            },
+            {
+              "title": "Santiago",
+              "value": "America/Santiago|Santiago"
+            },
+            {
+              "title": "São Paulo",
+              "value": "America/Sao_Paulo|São Paulo"
+            },
+            {
+              "title": "Seattle",
+              "value": "America/Los_Angeles|Seattle"
+            },
+            {
+              "title": "Seoul",
+              "value": "Asia/Seoul|Seoul"
+            },
+            {
+              "title": "Shanghai",
+              "value": "Asia/Shanghai|Shanghai"
+            },
+            {
+              "title": "Shenzhen",
+              "value": "Asia/Shanghai|Shenzhen"
+            },
+            {
+              "title": "Singapore",
+              "value": "Asia/Singapore|Singapore"
+            },
+            {
+              "title": "Sofia",
+              "value": "Europe/Sofia|Sofia"
+            },
+            {
+              "title": "St. John's",
+              "value": "America/St_Johns|St. John's"
+            },
+            {
+              "title": "Stockholm",
+              "value": "Europe/Stockholm|Stockholm"
+            },
+            {
+              "title": "Sydney",
+              "value": "Australia/Sydney|Sydney"
+            },
+            {
+              "title": "Taipei",
+              "value": "Asia/Taipei|Taipei"
+            },
+            {
+              "title": "Tashkent",
+              "value": "Asia/Tashkent|Tashkent"
+            },
+            {
+              "title": "Tbilisi",
+              "value": "Asia/Tbilisi|Tbilisi"
+            },
+            {
+              "title": "Tehran",
+              "value": "Asia/Tehran|Tehran"
+            },
+            {
+              "title": "Tel Aviv",
+              "value": "Asia/Jerusalem|Tel Aviv"
+            },
+            {
+              "title": "Tokyo",
+              "value": "Asia/Tokyo|Tokyo"
+            },
+            {
+              "title": "Toronto",
+              "value": "America/Toronto|Toronto"
+            },
+            {
+              "title": "Ulaanbaatar",
+              "value": "Asia/Ulaanbaatar|Ulaanbaatar"
+            },
+            {
+              "title": "Vancouver",
+              "value": "America/Vancouver|Vancouver"
+            },
+            {
+              "title": "Vienna",
+              "value": "Europe/Vienna|Vienna"
+            },
+            {
+              "title": "Warsaw",
+              "value": "Europe/Warsaw|Warsaw"
+            },
+            {
+              "title": "Washington, D.C.",
+              "value": "America/New_York|Washington, D.C."
+            },
+            {
+              "title": "Yangon",
+              "value": "Asia/Yangon|Yangon"
+            },
+            {
+              "title": "Yerevan",
+              "value": "Asia/Yerevan|Yerevan"
+            },
+            {
+              "title": "Zurich",
+              "value": "Europe/Zurich|Zurich"
+            },
+            {
+              "title": "UTC",
+              "value": "UTC|UTC"
+            }
+          ]
+        },
+        {
+          "name": "hour24",
+          "title": "Time Format",
+          "label": "Use 24-Hour Time",
+          "description": "Show 14:30 instead of 2:30 PM",
+          "type": "checkbox",
+          "required": false,
+          "default": true
+        }
+      ]
+    }
+  ],
+  "dependencies": {
+    "@raycast/api": "^2.18.1"
+  },
+  "devDependencies": {
+    "@raycast/eslint-config": "^2.2.0",
+    "@types/node": "^22.13.10",
+    "@types/react": "^19.3.0",
+    "eslint": "^9.39.2",
+    "prettier": "^3.7.4",
+    "typescript": "^5.9.3"
+  },
+  "scripts": {
+    "build": "ray build",
+    "dev": "ray develop",
+    "fix-lint": "ray lint --fix",
+    "lint": "ray lint",
+    "publish": "npx @raycast/api@latest publish"
+  }
+}
