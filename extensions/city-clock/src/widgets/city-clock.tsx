@@ -24,16 +24,17 @@ export default function CityClock() {
     <Widget.List isLoading={false}>
       <Widget.EmptyState title="No city" subtitle="Choose one in the widget's settings" />
       {parseCities([city1, city2, city3]).map(({ id, name, timeZone }) => {
-        const text = `${formatTime(now, timeZone, hour24)} · ${formatDate(now, timeZone)}`;
+        const time = formatTime(now, timeZone, hour24);
+        const date = formatDate(now, timeZone);
         return (
           <Widget.List.Item
             key={id}
             id={id}
-            subtitle={name}
-            title={text}
+            subtitle={`${name} · ${date}`}
+            title={time}
             actions={
               <ActionPanel>
-                <Action.CopyToClipboard title="Copy Time and Date" content={`${text} (${name})`} />
+                <Action.CopyToClipboard title="Copy Time and Date" content={`${time} · ${date} (${name})`} />
               </ActionPanel>
             }
           />
