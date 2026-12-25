@@ -2,6 +2,8 @@
 
 A minimal widget that shows the current time and date in up to three cities at the top of Root Search.
 
+Each city also shows its time zone, such as PST in winter and PDT in summer for Los Angeles, or GMT+8 for Beijing.
+
 ## Set Up
 
 1. Run **Manage Widgets** in Raycast and add **City Clock**.

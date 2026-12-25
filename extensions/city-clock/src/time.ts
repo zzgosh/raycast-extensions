@@ -24,3 +24,9 @@ export function formatTime(date: Date, timeZone: string, hour24: boolean) {
 export function formatDate(date: Date, timeZone: string) {
   return new Intl.DateTimeFormat("en-US", { timeZone, weekday: "short", month: "short", day: "numeric" }).format(date);
 }
+
+/** "PST" or "PDT" depending on the date, or "GMT+8" where US English has no common abbreviation. */
+export function formatZone(date: Date, timeZone: string) {
+  const parts = new Intl.DateTimeFormat("en-US", { timeZone, timeZoneName: "short" }).formatToParts(date);
+  return parts.find(({ type }) => type === "timeZoneName")?.value ?? "";
+}

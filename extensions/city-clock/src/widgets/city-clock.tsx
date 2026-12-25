@@ -1,6 +1,6 @@
 import { Action, ActionPanel, getPreferenceValues, Widget } from "@raycast/api";
 import { useEffect, useState } from "react";
-import { formatDate, formatTime, parseCities } from "../time";
+import { formatDate, formatTime, formatZone, parseCities } from "../time";
 
 const MINUTE = 60_000;
 
@@ -28,15 +28,16 @@ export default function CityClock() {
       {parseCities([city1, city2, city3]).map(({ id, name, timeZone }) => {
         const time = formatTime(now, timeZone, hour24);
         const date = formatDate(now, timeZone);
+        const zone = formatZone(now, timeZone);
         return (
           <Widget.Stats.Item
             key={id}
             id={id}
-            title={`${name} · ${date}`}
+            title={[...new Set([name, zone, date])].join(" · ")}
             value={time}
             actions={
               <ActionPanel>
-                <Action.CopyToClipboard title="Copy Time and Date" content={`${time} · ${date} (${name})`} />
+                <Action.CopyToClipboard title="Copy Time and Date" content={`${time} ${zone} · ${date} (${name})`} />
               </ActionPanel>
             }
           />
